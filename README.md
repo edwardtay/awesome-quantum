@@ -279,6 +279,7 @@ PQC, QKD, quantum networking, and quantum random-number generation solve differe
 | [SquidASM](https://github.com/QuTech-Delft/squidasm) | Simulation of applications running on quantum networks. |
 | [SeQUeNCe](https://github.com/sequence-toolbox/SeQUeNCe) | Discrete-event simulation for quantum network architectures and protocols. |
 | [NetSquid](https://netsquid.org/) | Quantum network simulation; review access and licensing requirements. |
+| [QuKayDee](https://qukaydee.com/) | Cloud-hosted QKD network simulator providing ETSI GS QKD 014 key delivery interfaces, for testing QKD integrations without hardware; free to use, not yet open source. |
 | [ETSI quantum key distribution](https://www.etsi.org/technical-groups/qkd/) | QKD interfaces, specifications, and standardization context. |
 
 ## ☁️ Hardware and cloud access
